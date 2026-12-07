@@ -39,7 +39,6 @@ export default function EventsPage() {
       <PageHero
         title="Events"
         subtitle="EquityCare in the Community"
-        imageSrc="/homepage.jpg"
         minHeightClassName="min-h-[45vh]"
       />
 

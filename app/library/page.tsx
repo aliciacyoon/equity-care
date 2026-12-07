@@ -85,7 +85,6 @@ export default function LibraryPage() {
       <PageHero
         title="Library"
         subtitle="Archive of Past Summits & Documents"
-        imageSrc="/homepage.jpg"
         minHeightClassName="min-h-[45vh]"
       />
 

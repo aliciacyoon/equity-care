@@ -41,7 +41,6 @@ export default function ResourcesPage() {
       <PageHero
         title="Community Health Resources"
         subtitle="Free & Low-Cost Clinics in Orange County"
-        imageSrc="/homepage.jpg"
         minHeightClassName="min-h-[45vh]"
       />
 

@@ -12,21 +12,13 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 })
 
 const linkStyle = "text-white hover:text-blue-400 transition-colors flex items-center justify-center w-12 h-12 rounded-full bg-[#b91f24]";
-const heroImage = "/images/hero.png";
-const sectionImage = "/images/section-bg.png";
 
 export default function AboutPage() {
   return (
     <main className="bg-[#f7f2df]">
-      {/* Hero — 330px tall, overlay rgba(70,49,52,0.52) */}
-      <section className="relative h-[330px] flex items-center justify-center overflow-hidden">
-        <img
-          src={heroImage}
-          alt="EquityCare"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-[rgba(70,49,52,0.52)]" />
-        <h1 className="relative z-10 text-white font-bold text-center px-6 text-[4.83rem] leading-[1.09] tracking-[0.09px] font-[family-name:var(--font-heading)]">
+      {/* Hero */}
+      <section className="h-[330px] flex items-center justify-center bg-[#f7f2df]">
+        <h1 className="text-slate-900 font-bold text-center px-6 text-[4.83rem] leading-[1.09] tracking-[0.09px] font-[family-name:var(--font-heading)]">
           EquityCare: Our Story
         </h1>
       </section>

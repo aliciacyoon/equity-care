@@ -31,10 +31,9 @@ export default function ApplyPage() {
 
   return (
     <main className="w-screen">
-      {/* Background image */}
-      <div className="relative w-full">
-        <img src="/images/apply-bg.png" className="w-full h-auto" alt="Apply background"/>
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-6 py-16 bg-black/40 space-y-8">
+      {/* Header */}
+      <div className="w-full bg-[#f7f2df]">
+        <div className="flex flex-col items-center justify-center text-center text-slate-900 px-6 py-20 space-y-8">
           <div className="space-y-6">
             <p className={`${leagueSpartan.className} text-7xl font-bold`}>Get Involved</p>
             <div>
@@ -45,7 +44,7 @@ export default function ApplyPage() {
           </div>
 
           <div className="flex gap-32 mt-6">
-            <Link href="https://forms.gle/2ThFqAEhWFUmxiCA7" className="bg-[#f28b1e] hover:bg-[#cf7517] px-8 py-4 rounded-md text-lg font-semibold transition">Become a Volunteer</Link>
+            <Link href="https://forms.gle/2ThFqAEhWFUmxiCA7" className="bg-[#f28b1e] hover:bg-[#cf7517] text-white px-8 py-4 rounded-md text-lg font-semibold transition">Become a Volunteer</Link>
             
           </div>
         </div>
