@@ -14,7 +14,12 @@ export default function FollowOurJourney() {
         target="_blank"
         rel = "noopener noreferrer"
         className={linkStyle}>
-          <Instagram className={iconStyle}/></Link> 
+          <Instagram className={iconStyle}/></Link>
+      <Link href="https://www.instagram.com/equitycare.oc/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-white text-xl font-medium hover:text-blue-300 transition-colors self-center">
+          @equitycare.oc</Link>
     </nav>
     </div>
     </div>

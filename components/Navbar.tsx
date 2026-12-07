@@ -35,9 +35,6 @@ export default function Navbar() {
           {links.map((l) => (
             <Link key={l.href} href={l.href}>{l.label}</Link>
           ))}
-          <Link className="bg-[#AA302C] text-white rounded-md px-3 py-1 whitespace-nowrap" href="#">
-            Donate Now
-          </Link>
         </div>
 
         {/* Hamburger — mobile only */}
@@ -60,13 +57,6 @@ export default function Navbar() {
               {l.label}
             </Link>
           ))}
-          <Link
-            href="#"
-            className="self-start bg-[#AA302C] text-white rounded-md px-4 py-2 whitespace-nowrap"
-            onClick={() => setOpen(false)}
-          >
-            Donate Now
-          </Link>
         </div>
       )}
     </nav>
