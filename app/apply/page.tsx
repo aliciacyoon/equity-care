@@ -5,7 +5,7 @@ import { League_Spartan, Plus_Jakarta_Sans } from "next/font/google";
 import { Instagram, Facebook, Twitter, Linkedin} from 'lucide-react';
 
 
-const linkStyle = "text-white hover:text-blue-400 transition-colors flex items-center justify-center w-12 h-12 rounded-full bg-[#b91f24]";
+const linkStyle = "text-white hover:text-blue-400 transition-colors flex items-center justify-center w-12 h-12 rounded-full bg-accent";
 const iconStyle = "size={48}";
 
 const leagueSpartan = League_Spartan({
@@ -31,43 +31,46 @@ export default function ApplyPage() {
 
   return (
     <main className="w-screen">
-      {/* Header */}
-      <div className="w-full bg-[#f7f2df]">
-        <div className="flex flex-col items-center justify-center text-center text-slate-900 px-6 py-20 space-y-8">
+      {/* Header: team photo with a black tint */}
+      <div
+        className="relative w-full bg-cover"
+        style={{ backgroundImage: "url('/images/beomme-a-volunteer.png')", backgroundPosition: "center 75%" }}
+      >
+        <div className="absolute inset-0 bg-black/55" />
+        <div className="relative z-10 flex flex-col items-center justify-center text-center text-white px-6 py-24 md:py-28 space-y-8">
           <div className="space-y-6">
-            <p className={`${leagueSpartan.className} text-7xl font-bold`}>Get Involved</p>
+            <p className={`${leagueSpartan.className} text-6xl md:text-7xl font-bold`}>Get Involved</p>
             <div>
               <p className={`${plusJakartaSans.className} text-xl font-bold max-w-3xl`}>Interested in making a difference?</p>
-              <p className={`${plusJakartaSans.className} text-xl font-bold max-w-3xl`}>You're in the right place!</p>
+              <p className={`${plusJakartaSans.className} text-xl font-bold max-w-3xl`}>You&apos;re in the right place!</p>
             </div>
-            <p className={`${plusJakartaSans.className} text-lg max-w-3xl`}>Must by 15+ years old.</p>
+            <p className={`${plusJakartaSans.className} text-lg max-w-3xl`}>Must be 15+ years old.</p>
           </div>
 
           <div className="flex gap-32 mt-6">
-            <Link href="https://forms.gle/2ThFqAEhWFUmxiCA7" className="bg-[#f28b1e] hover:bg-[#cf7517] text-white px-8 py-4 rounded-md text-lg font-semibold transition">Become a Volunteer</Link>
-            
+            <Link href="https://forms.gle/2ThFqAEhWFUmxiCA7" className="btn-primary">Become a Volunteer</Link>
           </div>
         </div>
       </div>
 
-      {/* Become a delegate */}
-      <section className="w-full bg-[#e9e4e2]">
-        <div className="bg-[#f28b1e] text-white text-center py-6">
-          <h2 className={`${leagueSpartan.className} text-6xl font-bold`}>Become a Volunteer</h2>
+      {/* Become a Volunteer bar */}
+      <section className="w-full">
+        <div className="bg-accent text-white text-center py-6">
+          <h2 className={`${leagueSpartan.className} text-5xl md:text-6xl font-bold`}>Become a Volunteer</h2>
         </div>
-        </section>
+      </section>
 
         
 {/**
         <div className="max-w-6xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-2 gap-12">
           <div className="space-y-6 text-gray-800">
 
-            <p className="text-2xl font-semibold text-[#b32626]">We are currently recruiting for Y7 and Y20!</p>
+            <p className="text-2xl font-semibold text-accent">We are currently recruiting for Y7 and Y20!</p>
             <Link className="underline" href="#">Click Here to Apply for Y7 and Y20</Link>
-            <p className="text-[#b32626]">Applications close on Wednesday, December 3rd, 2025</p>
+            <p className="text-accent">Applications close on Wednesday, December 3rd, 2025</p>
 
             <p className="leading-relaxed">Each year, YDC offers several opportunities for youth to represent young Canadians abroad at international meetings and speak to decision-makers on behalf of Canadian youth. Our delegations meet leaders, experts, and activists from around the world, and develop skills that will serve them in Canada and abroad.</p>
-            <p className="text-[#b32626]">Before applying, learn more about the different{" "}
+            <p className="text-accent">Before applying, learn more about the different{" "}
               <Link className="underline cursor-pointer" href="#">delegations</Link>.
             </p>
 
@@ -117,7 +120,7 @@ export default function ApplyPage() {
         <div className="w-[90%] max-w-5xl text-white flex flex-col gap-6">
           <div className="border-t border-white/40 pt-6">
             <button onClick={() => toggleStep(1)} className="w-full flex justify-between items-center mb-3 cursor-pointer">
-              <h3 className="text-xl font-semibold text-[#2F5592]">Step 1:</h3>
+              <h3 className="text-xl font-semibold text-navy">Step 1:</h3>
               <span>{openSteps.includes(1) ? "-" : "+"}</span>
             </button>
 
@@ -126,7 +129,7 @@ export default function ApplyPage() {
 
           <div className="border-t border-white/40 pt-6">
             <button onClick={() => toggleStep(2)} className="w-full flex justify-between items-center mb-3 cursor-pointer">
-              <h3 className="text-xl font-semibold text-[#2F5592]">Step 2:</h3>
+              <h3 className="text-xl font-semibold text-navy">Step 2:</h3>
               <span>{openSteps.includes(2) ? "-" : "+"}</span>
             </button>
 
@@ -141,9 +144,9 @@ export default function ApplyPage() {
       </section>
 
       {/* Executive team }
-      <section className="w-full bg-[#f7f2df] pb-16">
+      <section className="w-full bg-cream pb-16">
         {/* Header }
-        <div className="w-full bg-[#3b5f95] py-6 text-center">
+        <div className="w-full bg-navy py-6 text-center">
           <h2 className="text-6xl font-semibold text-white">Join the Executive Team</h2>
         </div>
 
@@ -155,7 +158,7 @@ export default function ApplyPage() {
             <img className="w-48 h-48 bg-gray-300 border border-gray-400" src="#"/>
           </div>
 
-          <div className="mt-10 text-[#B91F24] space-y-6 max-w-4xl">
+          <div className="mt-10 text-accent space-y-6 max-w-4xl">
             <h3 className="text-2xl font-semibold">We are currently recruiting for Y7 and Y20!</h3>
             <p>YDC is run by an all-youth, all-volunteer executive. We're a dedicated group from across the country that cares about empowering youth and elevating young voices in the global policy arena. We're focused on creating excellent opportunities, building networks, and opening doors for the young leaders in our country.</p>
             <p>Before applying, learn more about{" "}<Link className="underline" href="#"> our executive teams and their responsibilities</Link>.</p>

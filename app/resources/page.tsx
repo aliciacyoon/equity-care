@@ -37,16 +37,14 @@ export default function ResourcesPage() {
   }, [selected]);
 
   return (
-    <main className="bg-[#f7f2df] text-slate-900">
+    <main className="bg-cream text-navy">
       <PageHero
         title="Community Health Resources"
-        subtitle="Free & Low-Cost Clinics in Orange County"
-        minHeightClassName="min-h-[45vh]"
       />
 
       <div className="pb-20">
         <div className="mx-auto max-w-3xl px-6">
-          <p className="mt-10 text-center text-base leading-relaxed text-slate-700 md:text-lg">
+          <p className="mt-10 text-center text-base leading-relaxed text-navy/80 md:text-lg">
             Find free and sliding-scale healthcare clinics serving Orange County and the greater
             Los Angeles area. Filter by the services you need.
           </p>
@@ -54,7 +52,7 @@ export default function ResourcesPage() {
 
         {/* Filter chips */}
         <div className="mx-auto mt-8 max-w-4xl px-6">
-          <p className="mb-3 text-sm font-semibold text-slate-600 uppercase tracking-wide">
+          <p className="mb-3 text-sm font-semibold text-navy/70 uppercase tracking-wide">
             Filter by service
           </p>
           <div className="flex flex-wrap gap-2">
@@ -66,8 +64,8 @@ export default function ResourcesPage() {
                   onClick={() => toggleCategory(cat)}
                   className={`rounded-full px-4 py-1.5 text-sm font-medium ring-1 transition ${
                     active
-                      ? "bg-[#0f3b63] text-white ring-[#0f3b63]"
-                      : "bg-white text-slate-700 ring-slate-300 hover:ring-[#0f3b63]"
+                      ? "bg-navy text-white ring-navy"
+                      : "bg-white/70 text-navy/80 ring-navy/20 hover:ring-accent"
                   }`}
                 >
                   {cat}
@@ -77,7 +75,7 @@ export default function ResourcesPage() {
             {selected.length > 0 && (
               <button
                 onClick={() => setSelected([])}
-                className="rounded-full px-4 py-1.5 text-sm font-medium text-slate-500 ring-1 ring-slate-300 hover:ring-red-400 hover:text-red-500 transition"
+                className="rounded-full px-4 py-1.5 text-sm font-medium text-navy/60 ring-1 ring-navy/20 hover:ring-accent hover:text-accent transition"
               >
                 Clear all
               </button>
@@ -90,20 +88,20 @@ export default function ResourcesPage() {
           {filtered.map((resource) => (
             <div
               key={resource.id}
-              className="rounded-xl bg-white shadow-sm ring-1 ring-slate-200 p-5 flex flex-col gap-3"
+              className="rounded-xl bg-white/70 shadow-sm ring-1 ring-navy/10 p-5 flex flex-col gap-3"
             >
               <div>
                 <a
                   href={resource.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-lg font-bold text-[#0f3b63] hover:underline"
+                  className="text-lg font-bold text-navy hover:underline"
                 >
                   {resource.name}
                   <ExternalLinkIcon />
                 </a>
                 {resource.phone && (
-                  <p className="mt-1 text-sm text-slate-600 flex items-center">
+                  <p className="mt-1 text-sm text-navy/70 flex items-center">
                     <PhoneIcon />
                     <a href={`tel:${resource.phone.replace(/\D/g, "")}`} className="hover:underline">
                       {resource.phone}
@@ -116,7 +114,7 @@ export default function ResourcesPage() {
                 {resource.services.map((svc) => (
                   <span
                     key={svc}
-                    className="rounded-full bg-[#e8f0f8] px-3 py-0.5 text-xs font-medium text-[#0f3b63]"
+                    className="rounded-full bg-accent/10 px-3 py-0.5 text-xs font-medium text-navy"
                   >
                     {svc}
                   </span>
@@ -126,8 +124,8 @@ export default function ResourcesPage() {
               {resource.notes.length > 0 && (
                 <ul className="mt-1 space-y-0.5">
                   {resource.notes.map((note) => (
-                    <li key={note} className="text-xs text-slate-500 flex items-start gap-1.5">
-                      <span className="mt-0.5 shrink-0 w-1 h-1 rounded-full bg-[#f26f07] inline-block" />
+                    <li key={note} className="text-xs text-navy/60 flex items-start gap-1.5">
+                      <span className="mt-0.5 shrink-0 w-1 h-1 rounded-full bg-accent inline-block" />
                       {note}
                     </li>
                   ))}
@@ -137,7 +135,7 @@ export default function ResourcesPage() {
           ))}
 
           {filtered.length === 0 && (
-            <div className="col-span-2 rounded-xl bg-white p-8 text-center text-slate-600 ring-1 ring-slate-200">
+            <div className="col-span-2 rounded-xl bg-white/70 p-8 text-center text-navy/70 ring-1 ring-navy/10">
               No clinics match the selected filters.
             </div>
           )}

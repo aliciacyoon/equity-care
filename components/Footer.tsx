@@ -1,16 +1,19 @@
 import Link from "next/link";
+import { NAV_LINKS } from "@/lib/navLinks";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0A26A0] px-8 py-14 text-[#d1d5dc]">
+    <footer className="bg-navy px-8 py-14 text-cream/80">
       <div className="mx-auto max-w-6xl">
         <div className="flex gap-16 mb-12">
           <div className="shrink-0 w-48">
             <h3 className="text-white font-semibold text-lg mb-4">Quick Links</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
-              <li><Link href="/about" className="hover:text-white transition-colors">About</Link></li>
-              <li><Link href="/delegations" className="hover:text-white transition-colors">Get Involved</Link></li>
+              {NAV_LINKS.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="hover:text-accent transition-colors">{l.label}</Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

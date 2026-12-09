@@ -52,7 +52,7 @@ export default function HeartAnimation() {
             width: sp.big ? 8 : 5,
             height: sp.big ? 8 : 5,
             borderRadius: "50%",
-            background: sp.big ? "#D23C50" : "#F4A0AE",
+            background: sp.big ? "#F27005" : "#F9B27A",
             animation: "spkanim 0.9s ease-out forwards",
             pointerEvents: "none",
           }} />
@@ -68,14 +68,14 @@ export default function HeartAnimation() {
             ? "transform 0.12s cubic-bezier(0.34,1.8,0.64,1)"
             : "transform 0.26s cubic-bezier(0.34,1.1,0.64,1)",
           filter: beat
-            ? "drop-shadow(0 0 18px rgba(210,60,80,0.5))"
-            : "drop-shadow(0 6px 16px rgba(210,60,80,0.22))",
+            ? "drop-shadow(0 0 18px rgba(242,112,5,0.45))"
+            : "drop-shadow(0 6px 16px rgba(242,112,5,0.2))",
         }}
       >
         <defs>
           <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#E8607A" />
-            <stop offset="100%" stopColor="#C02840" />
+            <stop offset="0%" stopColor="#F7953F" />
+            <stop offset="100%" stopColor="#D35F00" />
           </linearGradient>
         </defs>
         <path

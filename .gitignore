@@ -2,3 +2,6 @@ node_modules/
 .next/
 .vercel
 .env*
+
+# original full-size event photos (web copies are in public/images/events)
+public/images/photos_rand/
