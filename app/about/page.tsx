@@ -120,12 +120,11 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Rest of the team */}
         <div className="flex flex-wrap justify-center gap-12">
           <div className="flex flex-col items-center gap-2 max-w-xs">
-            <img className="w-56 h-56 rounded-full object-cover object-top shadow-md" src="/images/vice-president.jpeg" alt="Joseph" />
+            <img className="w-56 h-56 rounded-full object-cover object-top shadow-md" src="/images/vice-president.jpeg" alt="Joseph Lee" />
             <p className="mt-3 text-navy font-semibold text-xl leading-snug font-[family-name:var(--font-heading)]">
-              Joseph
+              Joseph Lee
             </p>
             <p className="text-accent font-medium text-xs uppercase tracking-[0.15em] font-[family-name:var(--font-body)]">
               Vice President
